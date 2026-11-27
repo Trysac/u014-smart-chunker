@@ -1,7 +1,6 @@
 # smart-chunker
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-smart-chunker)](https://pypi.org/project/trysac-smart-chunker/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-smart-chunker)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u014-smart-chunker/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u014-smart-chunker/actions/workflows/ci.yml)
 
 Split CommonMark and GFM Markdown into retrieval chunks along headings, tables and code fences under a token budget, with sentence overlap and line-range metadata.
@@ -12,10 +11,12 @@ Fixed-size character splitting cuts tables in half, separates code from its expl
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-smart-chunker
+pip install "git+https://github.com/Trysac/u014-smart-chunker"
 # or
-uv add trysac-smart-chunker
+uv add "git+https://github.com/Trysac/u014-smart-chunker"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
