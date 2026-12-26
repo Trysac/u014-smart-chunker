@@ -16,7 +16,7 @@ Not defended:
 - **Custom counters**: a caller-supplied `counter` is executed as given; its cost and behaviour are the caller's responsibility.
 - **Content semantics**: the library does not sanitize Markdown or HTML content; output must be escaped by the consumer if rendered.
 
-Supply chain: no runtime dependencies; Dependabot weekly updates; actions pinned to major versions; minimal workflow permissions.
+Supply chain: no runtime dependencies; actions pinned to major versions; minimal workflow permissions.
 
 Secrets: `gitleaks` runs in the local gates and in CI; `.env` files are git-ignored.
 
